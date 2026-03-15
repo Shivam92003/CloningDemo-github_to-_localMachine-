@@ -12,4 +12,5 @@ To see status : git status
 To add file :git add filename
 To add all file : git add --all
 To comit file : git commit -m"some message"
+To push changes github n github :git push origin main
 
